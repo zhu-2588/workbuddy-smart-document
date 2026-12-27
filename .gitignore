@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+dist/
+*.docx
+*.pdf
+*.png
+*.bundle
+*.zip
+!packages/smart-docx-layout-cn-*.zip
+.ruff_cache/
